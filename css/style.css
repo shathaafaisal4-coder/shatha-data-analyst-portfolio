@@ -186,8 +186,6 @@ figcaption { font-size: 13px; font-style: italic; color: var(--muted); margin-to
 
 /* ------------------------------------------------ education */
 .h-sm { font-size: 26px !important; }
-.gpa { margin: 18px 0 0; color: var(--muted); font-weight: 600; letter-spacing: .1em; font-size: 13px; }
-.gpa b { font-size: 48px; font-weight: 300; color: var(--accent); letter-spacing: 0; margin-right: 10px; vertical-align: middle; }
 .cert { font-size: 26px; margin-bottom: 6px; }
 .cert a { color: var(--navy); }
 .cert a:hover { color: var(--accent); }
