@@ -1,4 +1,4 @@
-// Shatha Alhujaili · Data Analyst Portfolio — navigation, active section and screenshot lightbox
+// Shatha Alhujaili · Portfolio: navigation, active section, project filter and screenshot lightbox
 (function () {
   "use strict";
 
@@ -23,7 +23,8 @@
   var navAnchors = Array.prototype.slice.call(links.querySelectorAll('a[href^="#"]'));
   var map = {};
   navAnchors.forEach(function (a) { map[a.getAttribute("href").slice(1)] = a; });
-  var groups = { "case-1": "airport", "case-2": "airport", "case-3": "airport", workflow: "more" };
+  var groups = { summary: "about", map: "capabilities", "case-1": "airport", "case-2": "airport", "case-3": "airport", more: "airport",
+                 "data-detective": "projects", academic: "projects", workflow: "projects" };
   if ("IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
@@ -67,6 +68,22 @@
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && !box.hidden) closeBox();
     if (e.key === "Escape" && links.classList.contains("open")) closeMenu();
+  });
+
+  // project filter
+  var filterBtns = document.querySelectorAll(".filter");
+  var cards = document.querySelectorAll("#project-grid .card");
+  var status = document.getElementById("filter-status");
+  filterBtns.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var f = b.getAttribute("data-filter"), shown = 0;
+      filterBtns.forEach(function (o) { var on = o === b; o.classList.toggle("is-active", on); o.setAttribute("aria-pressed", String(on)); });
+      cards.forEach(function (c) {
+        var match = f === "all" || (" " + c.getAttribute("data-cat") + " ").indexOf(" " + f + " ") > -1;
+        c.hidden = !match; if (match) shown++;
+      });
+      if (status) status.textContent = f === "all" ? "" : shown + " of " + cards.length + " projects shown.";
+    });
   });
 
   var y = document.getElementById("year");

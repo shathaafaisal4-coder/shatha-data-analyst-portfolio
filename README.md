@@ -1,6 +1,6 @@
-# Shatha Faisal Alhujaili — Data Analyst Portfolio
+# Shatha Faisal Alhujaili — Portfolio
 
-Professional portfolio website: operational data analysis, Excel & VBA automation, dashboards and KPI reporting, with case studies from my practical training in Air Operations Management at Madinah Airport.
+Portfolio of a Management Information Systems graduate: data analytics, business intelligence, systems analysis, automation and UI/UX. Each skill is linked to the project that shows it, including case studies from my practical training in Air Operations Management at Madinah Airport and my interactive project DATA DETECTIVE.
 
 **Live site:** https://shathaafaisal4-coder.github.io/shatha-data-analyst-portfolio/
 
@@ -10,9 +10,9 @@ Professional portfolio website: operational data analysis, Excel & VBA automatio
 |---|---|
 | `index.html` | The single-page portfolio |
 | `css/style.css` | Styles (responsive; desktop, tablet and mobile) |
-| `js/main.js` | Mobile menu, active-section highlight, screenshot lightbox |
-| `assets/img/` | Anonymized screenshots of original work |
-| `assets/Shatha_Alhujaili_Data_Analyst_Portfolio.pdf` | Downloadable PDF version (13 pages) |
+| `js/main.js` | Mobile menu, active-section highlight, project filter, screenshot lightbox |
+| `assets/img/` | Anonymized screenshots of original airport work, and DATA DETECTIVE screenshots |
+| `assets/Shatha_Alhujaili_Data_Analyst_Portfolio.pdf` | Downloadable PDF version (15 pages) |
 | `.nojekyll` | Tells GitHub Pages to serve the files as-is |
 
 No build step and no external libraries: plain HTML, CSS and JavaScript.
